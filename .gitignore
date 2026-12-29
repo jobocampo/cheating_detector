@@ -1,0 +1,14 @@
+# Local Python environments
+.venv/
+.conda/
+venv/
+.vscode/
+
+# Python cache and package artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Detector output (can contain identifiable webcam images)
+evidence/
+cheating_log.csv
